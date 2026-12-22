@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F6ED" />
+      <stop offset="100%" stop-color="#DFE8D7" />
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3D5A42" />
+      <stop offset="100%" stop-color="#1C3B2B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid Pattern -->
+  <g opacity="0.15" stroke="#2D5A27" stroke-width="1">
+    <line x1="0" y1="150" x2="800" y2="150" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="450" x2="800" y2="450" />
+    <line x1="200" y1="0" x2="200" y2="600" />
+    <line x1="400" y1="0" x2="400" y2="600" />
+    <line x1="600" y1="0" x2="600" y2="600" />
+  </g>
+
+  <!-- Central Badge Container -->
+  <rect x="250" y="140" width="300" height="230" rx="28" fill="#FFFFFF" fill-opacity="0.8" stroke="#CFDCBE" stroke-width="2" />
+
+  <!-- Machinery Silhouette Icon -->
+  <g transform="translate(330, 180) scale(1.1)" fill="url(#iconGrad)">
+    <!-- Cabin & Hood -->
+    <path d="M25 45 L50 45 L70 30 L105 30 L115 50 L125 50 C128 50 130 52 130 55 L130 75 L120 75 C118 68 111 63 103 63 C95 63 88 68 86 75 L52 75 C50 62 38 52 24 52 C21 52 18 53 16 54 L16 48 C16 46 18 45 20 45 Z" />
+    <rect x="52" y="34" width="16" height="11" rx="2" fill="#FFFFFF" opacity="0.7" />
+    <rect x="72" y="34" width="28" height="11" rx="2" fill="#FFFFFF" opacity="0.7" />
+    <!-- Exhaust Stack -->
+    <rect x="98" y="18" width="4" height="14" rx="1" />
+    <rect x="96" y="16" width="8" height="3" rx="1" />
+    <!-- Big Rear Wheel -->
+    <circle cx="24" cy="76" r="22" />
+    <circle cx="24" cy="76" r="14" fill="#FFFFFF" opacity="0.85" />
+    <circle cx="24" cy="76" r="6" />
+    <!-- Small Front Wheel -->
+    <circle cx="103" cy="79" r="14" />
+    <circle cx="103" cy="79" r="8" fill="#FFFFFF" opacity="0.85" />
+    <circle cx="103" cy="79" r="3.5" />
+  </g>
+
+  <!-- Neutral Label -->
+  <text x="400" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#1C3B2B" text-anchor="middle" letter-spacing="0.5">
+    AgriResQ Equipment
+  </text>
+  <text x="400" y="450" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#5A7360" text-anchor="middle">
+    Verified Machinery Listing • Photo Pending
+  </text>
+</svg>
+
